@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Change Parent to Theme.MaterialComponents.DayNight.NoActionBar -->
+    <style name="Theme.BioFlocApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">        <!-- Primary brand color. -->
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorSecondary">#1B5E20</item>
+        <item name="colorPrimaryVariant">#1B5E20</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+</resources>

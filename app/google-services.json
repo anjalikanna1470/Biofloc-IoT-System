@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "978595929876",
+    "firebase_url": "https://biofloc-app-3ac15-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "biofloc-app-3ac15",
+    "storage_bucket": "biofloc-app-3ac15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978595929876:android:4bc879665e7d330724ec01",
+        "android_client_info": {
+          "package_name": "com.example.bioflocapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMKXH96xVOi49MF-sEuh0w8sZ8lWmuq_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
